@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0F4270">
+<title>MonegrosBook · Gracias</title>
+<meta property="og:title" content="MonegrosBook · Tienes una carta">
+<meta property="og:description" content="Del staff de MonegrosBook, con cariño (y con roadbook).">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=Caveat:wght@600;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#0F4270;--azul2:#0a3157;--amarillo:#FABD12;--terra:#BF5A33;--crema:#F4F1E8;--ink:#13171c;
+--ft:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--fx:Inter,system-ui,Arial,sans-serif;--fh:Caveat,cursive;--fm:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--azul2);color:#fff;font:16px/1.45 var(--fx);overflow:hidden;-webkit-tap-highlight-color:transparent}
+.app{position:fixed;inset:0;display:flex;flex-direction:column;max-width:520px;margin:0 auto;background:var(--azul);overflow:hidden}
+/* barras tipo stories */
+.bars{display:flex;gap:4px;padding:calc(10px + env(safe-area-inset-top)) 14px 0;z-index:5}
+.bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.25);overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:var(--amarillo);transition:width .35s}
+.bars i.on b{width:100%}
+.top{display:flex;justify-content:space-between;align-items:center;padding:10px 16px 0;z-index:5}
+.top img{height:26px;width:auto}
+.km{font:700 12px var(--fm);letter-spacing:.08em;color:var(--amarillo);border:1.5px solid var(--amarillo);padding:3px 8px;border-radius:4px}
+.track{flex:1;display:flex;transition:transform .55s cubic-bezier(.7,0,.2,1)}
+.s{flex:0 0 100%;height:100%;padding:18px 22px calc(96px + env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:center;gap:16px;position:relative;overflow:hidden}
+.k{font:700 12px var(--fm);letter-spacing:.14em;text-transform:uppercase;color:var(--amarillo)}
+h1,h2{font-family:var(--ft);font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+h1{font-size:clamp(54px,16vw,84px)}
+h2{font-size:clamp(40px,11.5vw,60px)}
+h1 em,h2 em{font-style:normal;color:var(--amarillo)}
+p{font-size:17px;color:rgba(255,255,255,.9);max-width:30em}
+p b{color:#fff}
+.hand{font:700 30px/1.1 var(--fh);color:var(--amarillo);transform:rotate(-3deg);display:inline-block}
+.small{font-size:13px;color:rgba(255,255,255,.65)}
+/* viñeta de roadbook */
+.rb{display:grid;grid-template-columns:64px 1fr 74px;border:2px solid rgba(255,255,255,.85);border-radius:6px;overflow:hidden;background:rgba(255,255,255,.04)}
+.rb>div{padding:10px;border-right:2px solid rgba(255,255,255,.85);display:flex;flex-direction:column;justify-content:center}
+.rb>div:last-child{border-right:0}
+.rb .n{font:800 30px/1 var(--ft);color:var(--amarillo);align-items:center;text-align:center}
+.rb .n small{display:block;font:700 10px var(--fm);color:rgba(255,255,255,.7);margin-top:4px}
+.rb .t{align-items:center}
+.rb .t svg{width:100%;height:auto;max-height:110px}
+.rb .c{font:700 12px/1.25 var(--fm);text-transform:uppercase;color:#fff;align-items:center;text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:700 13px var(--fx);padding:7px 12px;border-radius:99px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25)}
+.chip.y{background:var(--amarillo);color:var(--ink);border-color:var(--amarillo)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:rgba(255,255,255,.07);border-left:4px solid var(--amarillo);border-radius:6px;padding:12px}
+.stat b{display:block;font:900 40px/1 var(--ft);color:#fff}
+.stat span{font-size:13px;color:rgba(255,255,255,.75)}
+/* bono */
+.s.gift{background:var(--crema);color:var(--ink)}
+.s.gift .k{color:var(--terra)}
+.s.gift h2{color:var(--azul)} .s.gift h2 em{color:var(--terra)}
+.s.gift p{color:#33393f}
+.s.gift p b{color:var(--ink)}
+.s.gift{gap:12px;justify-content:flex-start;padding-top:22px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.s.gift>*{flex-shrink:0}
+.s.gift h2{font-size:clamp(34px,10vw,52px)}
+.ticket{position:relative;background:#fff;border-radius:14px;box-shadow:0 14px 34px rgba(15,66,112,.22);overflow:hidden}
+.ticket .hd{background:var(--azul);color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ticket .hd b{font:800 22px/1 var(--ft);text-transform:uppercase;letter-spacing:.02em}
+.ticket .hd span{font:700 11px var(--fm);color:var(--amarillo);text-align:right}
+.ticket .bd{padding:14px 16px 16px;display:grid;gap:10px}
+.ticket .row{display:flex;gap:10px;align-items:center;font-weight:600;font-size:16px}
+.ticket .row i{flex:0 0 34px;height:34px;border-radius:50%;background:var(--amarillo);display:grid;place-items:center;font-style:normal;font-size:17px}
+.ticket .cut{border-top:2px dashed #cfd6dc;margin:2px -16px 0;position:relative}
+.ticket .cut:before,.ticket .cut:after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:var(--crema)}
+.ticket .cut:before{left:-10px}.ticket .cut:after{right:-10px}
+.ticket .ft{font:600 13px var(--fx);color:#5a636e}
+.ticket .ft b{color:var(--ink)}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;background:#1f7a43;color:#fff;font:800 19px var(--ft);text-transform:uppercase;letter-spacing:.03em;padding:15px 18px;border-radius:12px;box-shadow:0 8px 18px rgba(31,122,67,.3)}
+.cta svg{width:22px;height:22px}
+/* nav */
+.nav{position:absolute;left:0;right:0;bottom:0;padding:14px 18px calc(16px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:center;z-index:6;pointer-events:none}
+.nav button{pointer-events:auto;border:0;cursor:pointer;font:800 17px var(--ft);text-transform:uppercase;letter-spacing:.04em;border-radius:99px;padding:12px 20px}
+.prev{background:rgba(255,255,255,.12);color:#fff}
+.next{background:var(--amarillo);color:var(--ink);box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.app.light .prev{background:rgba(15,66,112,.1);color:var(--azul)}
+.prev[hidden]{visibility:hidden;display:block}
+/* animaciones de entrada */
+.s>*{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.s.act>*{opacity:1;transform:none}
+.s.act>*:nth-child(2){transition-delay:.12s}.s.act>*:nth-child(3){transition-delay:.24s}
+.s.act>*:nth-child(4){transition-delay:.36s}.s.act>*:nth-child(5){transition-delay:.48s}.s.act>*:nth-child(6){transition-delay:.6s}
+.dust{position:absolute;inset:auto -20% -30% -20%;height:55%;background:radial-gradient(ellipse at 50% 100%,rgba(191,90,51,.55),transparent 65%);pointer-events:none;opacity:.9}
+.s.act .dust{opacity:.9}
+.stamp{position:absolute;right:-18px;top:90px;transform:rotate(14deg);font:900 15px var(--ft);letter-spacing:.14em;text-transform:uppercase;color:var(--amarillo);border:3px solid var(--amarillo);padding:6px 12px;border-radius:6px;opacity:.85}
+.s.act .stamp{opacity:.85;transform:rotate(14deg)}
+@media (prefers-reduced-motion:reduce){.track,.s>*{transition:none}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <div class="bars" id="bars"></div>
+  <div class="top"><img src="https://storage.mlcdn.com/account_image/1521409/5kZpQw9fznJOPiPRpOjKcxByhSwLbrmwUBhfuMEk.png" alt="MonegrosBook"><span class="km" id="km">KM 0</span></div>
+  <div class="track" id="track">
+
+    <section class="s">
+      <div class="dust"></div>
+      <span class="k">Correo interno · Staff MonegrosBook</span>
+      <h1>Hola,<br><em id="nm1">crack</em></h1>
+      <p>Esto no es otro mail de logística. Ni otro cuadrante de turnos. Te lo prometemos.</p>
+      <p class="small">Pasa las páginas con la flecha (o deslizando). Es corto. Como un enlace de pista bonita.</p>
+    </section>
+
+    <section class="s">
+      <span class="k">Viñeta 1 · Antes de la salida</span>
+      <h2>Cuando esto<br>era solo <em>un Excel</em></h2>
+      <div class="rb">
+        <div class="n">0,0<small>KM</small></div>
+        <div class="t"><svg viewBox="0 0 100 110" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><circle cx="50" cy="92" r="7" fill="#fff"/><path d="M50 85V40"/><path d="M50 40 78 18" stroke="#FABD12" stroke-width="7"/><path d="m66 14 14 2-4 14" stroke="#FABD12" stroke-width="7" stroke-linejoin="round"/><path d="M50 40 24 22" opacity=".45"/></svg></div>
+        <div class="c">Gira hacia<br>el equipo</div>
+      </div>
+      <p>Antes de que nadie arrancara una moto, tú ya estabas ahí. Llamadas, recados, montajes, «esto ya lo miro yo». Sin eso, MonegrosBook se quedaba en idea de sobremesa.</p>
+    </section>
+
+    <section class="s">
+      <span class="k">Viñeta 2 · 6 y 7 de noviembre</span>
+      <h2>Y luego<br>llegó <em>el día</em></h2>
+      <p id="dur">Madrugones, polvo, frío del bueno y una sonrisa que no se te fue en todo el fin de semana.</p>
+      <div class="chips" id="chips"></div>
+      <span class="hand">Eso no se paga con dinero…</span>
+    </section>
+
+    <section class="s">
+      <span class="k">Viñeta 3 · Balance de la primera edición</span>
+      <h2>Salió <em>redonda</em>.<br>Y no por casualidad</h2>
+      <div class="stats">
+        <div class="stat"><b>500</b><span>bookers en la salida</span></div>
+        <div class="stat"><b>1.ª</b><span>edición y ya con ganas de la 2.ª</span></div>
+        <div class="stat"><b>0</b><span>ganas de hacerla sin vosotros</span></div>
+        <div class="stat"><b>∞</b><span>litros de café en el pabellón</span></div>
+      </div>
+      <p>Mil gracias por el apoyo de antes, de durante y de los «¿necesitas algo más?» de después.</p>
+    </section>
+
+    <section class="s">
+      <div class="stamp">Cortesía staff</div>
+      <span class="k">Viñeta 4 · Atención: cambio de rumbo</span>
+      <h2>…pero con<br><em>una noche</em><br>en el Pirineo, sí</h2>
+      <p>Te toca descansar a ti. Y no en una silla plegable al lado de una valla.</p>
+      <span class="hand">Sigue a la última viñeta →</span>
+    </section>
+
+    <section class="s gift">
+      <span class="k">Tu regalo · Bono para 2 personas</span>
+      <h2>Noche, cena<br>y <em>spa</em> en Benasque</h2>
+      <div class="ticket">
+        <div class="hd"><b>SOMMOS Hotel<br>Benasque Spa</b><span>BONO REGALO<br>MONEGROSBOOK<br>Nº <span id="num">001</span></span></div>
+        <div class="bd">
+          <div class="row"><i>🛏️</i>1 noche en habitación doble</div>
+          <div class="row"><i>🍽️</i>Cena para dos</div>
+          <div class="row"><i>💧</i>Entrada al spa</div>
+          <div class="cut"></div>
+          <div class="ft">A nombre de <b id="nm2">ti</b> + acompañante · Fechas: <b>última semana de mayo, junio, septiembre u octubre de 2027</b></div>
+        </div>
+      </div>
+      <p>Solo tienes que decirnos <b>qué fechas te van bien</b> y lo reservamos nosotros.</p>
+      <a class="cta" id="cta" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>Decir mis fechas</a>
+      <p class="small" style="color:#5a636e">Con todo el cariño del Staff MonegrosBook · Roadbook &amp; Friends</p>
+    </section>
+
+  </div>
+  <div class="nav"><button class="prev" id="prev" hidden>‹ Atrás</button><button class="next" id="next">Empezar ›</button></div>
+</div>
+<script>
+(function(){
+  var P={
+    xavi:{n:'Xavi',num:'001',d:'A las 06:50 en la salida, con el chaleco puesto antes que nadie, y después a la ruta On-Road a hacer de marshal en moto. Kilómetros, frío y cero quejas.',c:['06:50 en la salida','Marshal On-Road','Moto y kilómetros','Cero quejas']},
+    toni:{n:'Toni',num:'002',d:'A las 06:50 en la salida ordenando cajones y, después, a la ruta On-Road a cuidar de los bookers en moto. De esos que están en todas partes.',c:['06:50 en la salida','Marshal On-Road','Siempre a mano','Cero quejas']},
+    xulik:{n:'Xulik',num:'003',d:'El jefe de Verificaciones: dorsales, sonómetro y 500 motos pasando por tus manos con paciencia infinita. Y el sábado, otra vez al pie del cañón.',c:['Jefe de Verificaciones','Sonómetro en mano','500 motos','Paciencia infinita']}
+  };
+  var q=(location.search.match(/[?&]para=([^&]+)/)||[])[1]||'';q=decodeURIComponent(q).toLowerCase();
+  var p=P[q]||{n:'crack',num:'000',d:document.getElementById('dur').textContent,c:['Antes','Durante','Después','Siempre']};
+  document.getElementById('nm1').textContent=p.n;
+  document.getElementById('nm2').textContent=p.n;
+  document.getElementById('num').textContent=p.num;
+  document.getElementById('dur').textContent=p.d;
+  document.getElementById('chips').innerHTML=p.c.map(function(t,i){return '<span class="chip'+(i===0?' y':'')+'">'+t+'</span>'}).join('');
+  var msg='¡Hola Xavi! Soy '+p.n+'. Me ha encantado la carta de MonegrosBook 🙌 Para el bono de SOMMOS Benasque nos irían bien estas fechas: ';
+  document.getElementById('cta').href='https://wa.me/34678618143?text='+encodeURIComponent(msg);
+  document.title='MonegrosBook · Gracias, '+p.n;
+
+  var track=document.getElementById('track'),S=[].slice.call(track.children),N=S.length,i=0;
+  var bars=document.getElementById('bars');bars.innerHTML=S.map(function(){return '<i><b></b></i>'}).join('');
+  var B=[].slice.call(bars.children),km=document.getElementById('km'),prev=document.getElementById('prev'),next=document.getElementById('next'),app=document.getElementById('app');
+  var KM=['KM 0','KM 0,0','KM 6,11','KM 329','KM 329,7','META'];
+  function go(n){i=Math.max(0,Math.min(N-1,n));track.style.transform='translateX('+(-100*i)+'%)';
+    S.forEach(function(s,k){s.classList.toggle('act',k===i)});B.forEach(function(b,k){b.classList.toggle('on',k<=i)});
+    km.textContent=KM[i]||('KM '+i);prev.hidden=i===0;next.style.visibility=i===N-1?'hidden':'visible';
+    next.textContent=i===0?'Empezar ›':(i===N-2?'Ver mi regalo ›':'Siguiente ›');app.classList.toggle('light',S[i].classList.contains('gift'));}
+  next.onclick=function(){go(i+1)};prev.onclick=function(){go(i-1)};
+  var x0=null;app.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  app.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(i+(dx<0?1:-1));x0=null},{passive:true});
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)});
+  go(0);
+})();
+</script>
+</body>
+</html>
