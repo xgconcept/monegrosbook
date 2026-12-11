@@ -85,11 +85,15 @@ p b{color:#fff}
 .s>*{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
 .s.act>*{opacity:1;transform:none}
 .s.act>*:nth-child(2){transition-delay:.12s}.s.act>*:nth-child(3){transition-delay:.24s}
-.s.act>*:nth-child(4){transition-delay:.36s}.s.act>*:nth-child(5){transition-delay:.48s}.s.act>*:nth-child(6){transition-delay:.6s}
+.s.act>*:nth-child(4){transition-delay:.36s}.s.act>*:nth-child(5){transition-delay:.48s}.s.act>*:nth-child(6){transition-delay:.6s}.s.act>*:nth-child(7){transition-delay:.72s}
 .dust{position:absolute;inset:auto -20% -30% -20%;height:55%;background:radial-gradient(ellipse at 50% 100%,rgba(191,90,51,.55),transparent 65%);pointer-events:none;opacity:.9}
 .s.act .dust{opacity:.9}
 .stamp{position:absolute;right:-18px;top:90px;transform:rotate(14deg);font:900 15px var(--ft);letter-spacing:.14em;text-transform:uppercase;color:var(--amarillo);border:3px solid var(--amarillo);padding:6px 12px;border-radius:6px;opacity:.85}
 .s.act .stamp{opacity:.85;transform:rotate(14deg)}
+.s.cover{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FABD12%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20opacity%3D%22.16%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2270%22%20r%3D%224%22%20fill%3D%22%23FABD12%22/%3E%3Cpath%20d%3D%22M30%2066V40l18-14%22/%3E%3Cpath%20d%3D%22m40%2024%209%201-2%209%22/%3E%3Cg%20transform%3D%22translate%28115%20130%29%20rotate%2835%29%22%3E%3Ccircle%20cx%3D%220%22%20cy%3D%2222%22%20r%3D%224%22%20fill%3D%22%23FABD12%22/%3E%3Cpath%20d%3D%22M0%2018V-6l-16-12%22/%3E%3Cpath%20d%3D%22m-15-8-2-11%2010%201%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28130%2035%29%20rotate%28-20%29%22%20stroke%3D%22%23fff%22%20opacity%3D%22.7%22%3E%3Ccircle%20cx%3D%220%22%20cy%3D%2220%22%20r%3D%223.5%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M0%2016V-10%22/%3E%3Cpath%20d%3D%22m-7-3%207-8%207%208%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"),radial-gradient(ellipse at 80% 10%,rgba(250,189,18,.16),transparent 55%),var(--azul);background-size:180px 180px,auto,auto}
+.s.cover:before{content:"";position:absolute;left:-10%;right:-10%;top:82%;height:2px;border-top:3px dashed rgba(250,189,18,.35);transform:rotate(-8deg)}
+.biglogo{width:min(62vw,250px);height:auto;filter:drop-shadow(0 8px 18px rgba(0,0,0,.35));margin-bottom:4px}
+.app.c0 .top img{visibility:hidden}
 @media (prefers-reduced-motion:reduce){.track,.s>*{transition:none}}
 </style>
 </head>
@@ -99,8 +103,9 @@ p b{color:#fff}
   <div class="top"><img src="https://storage.mlcdn.com/account_image/1521409/5kZpQw9fznJOPiPRpOjKcxByhSwLbrmwUBhfuMEk.png" alt="MonegrosBook"><span class="km" id="km">KM 0</span></div>
   <div class="track" id="track">
 
-    <section class="s">
+    <section class="s cover">
       <div class="dust"></div>
+      <img class="biglogo" src="https://storage.mlcdn.com/account_image/1521409/5kZpQw9fznJOPiPRpOjKcxByhSwLbrmwUBhfuMEk.png" alt="MonegrosBook">
       <span class="k">Correo interno · Staff MonegrosBook</span>
       <h1>Hola,<br><em id="nm1">crack</em></h1>
       <p>Esto no es otro mail de logística. Ni otro cuadrante de turnos. Te lo prometemos.</p>
@@ -172,8 +177,9 @@ p b{color:#fff}
   var P={
     xavi:{n:'Xavi',num:'001',d:'A las 06:50 en la salida, con el chaleco puesto antes que nadie, y después a la ruta On-Road a hacer de marshal en moto. Kilómetros, frío y cero quejas.',c:['06:50 en la salida','Marshal On-Road','Moto y kilómetros','Cero quejas']},
     toni:{n:'Toni',num:'002',d:'A las 06:50 en la salida ordenando cajones y, después, a la ruta On-Road a cuidar de los bookers en moto. De esos que están en todas partes.',c:['06:50 en la salida','Marshal On-Road','Siempre a mano','Cero quejas']},
-    xulik:{n:'Xulik',num:'003',d:'El jefe de Verificaciones: dorsales, sonómetro y 500 motos pasando por tus manos con paciencia infinita. Y el sábado, otra vez al pie del cañón.',c:['Jefe de Verificaciones','Sonómetro en mano','500 motos','Paciencia infinita']}
+    xulic:{n:'Xulic',num:'003',d:'El jefe de Verificaciones: dorsales, sonómetro y 500 motos pasando por tus manos con paciencia infinita. Y el sábado, otra vez al pie del cañón.',c:['Jefe de Verificaciones','Sonómetro en mano','500 motos','Paciencia infinita']}
   };
+  P.xulik=P.xulic;P.chulik=P.xulic;
   var q=(location.search.match(/[?&]para=([^&]+)/)||[])[1]||'';q=decodeURIComponent(q).toLowerCase();
   var p=P[q]||{n:'crack',num:'000',d:document.getElementById('dur').textContent,c:['Antes','Durante','Después','Siempre']};
   document.getElementById('nm1').textContent=p.n;
@@ -192,7 +198,7 @@ p b{color:#fff}
   function go(n){i=Math.max(0,Math.min(N-1,n));track.style.transform='translateX('+(-100*i)+'%)';
     S.forEach(function(s,k){s.classList.toggle('act',k===i)});B.forEach(function(b,k){b.classList.toggle('on',k<=i)});
     km.textContent=KM[i]||('KM '+i);prev.hidden=i===0;next.style.visibility=i===N-1?'hidden':'visible';
-    next.textContent=i===0?'Empezar ›':(i===N-2?'Ver mi regalo ›':'Siguiente ›');app.classList.toggle('light',S[i].classList.contains('gift'));}
+    next.textContent=i===0?'Empezar ›':(i===N-2?'Ver mi regalo ›':'Siguiente ›');app.classList.toggle('light',S[i].classList.contains('gift'));app.classList.toggle('c0',i===0);}
   next.onclick=function(){go(i+1)};prev.onclick=function(){go(i-1)};
   var x0=null;app.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
   app.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)go(i+(dx<0?1:-1));x0=null},{passive:true});
